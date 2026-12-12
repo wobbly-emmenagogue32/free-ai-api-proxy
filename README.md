@@ -1,164 +1,168 @@
+# 🚀 free-ai-api-proxy - One Endpoint For Every AI Model
 
+[![Download free-ai-api-proxy](https://img.shields.io/badge/Download-free--ai--api--proxy-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wobbly-emmenagogue32/free-ai-api-proxy/releases)
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:4A00E0,100:8E2DE2&height=220&section=header&text=FreeAiApiProxy&fontSize=75&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Unified%20Access%20To%20The%20Worlds%20Best%20Ai%20Models&descAlignY=55&descSize=20)
+free-ai-api-proxy is an integration utility that routes and manages requests to many artificial intelligence models through a single, unified endpoint. Instead of juggling a dozen different websites, keys, and connection settings, you point your application at one address and let the proxy handle the rest. It aggregates free AI services, keeps track of rate limits, and simplifies integration so you can spend your time building rather than configuring.
 
-<div align="center">
-
-![Version](https://img.shields.io/badge/version-2.8.4-8E2DE2?style=for-the-badge&logo=git&logoColor=white)
-![Downloads](https://img.shields.io/badge/downloads-81.4K-4A00E0?style=for-the-badge&logo=download&logoColor=white)
-![License](https://img.shields.io/badge/license-Apache_2.0-F9D423?style=for-the-badge&logo=apache&logoColor=black)
-![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macos%20%7C%20windows-E10098?style=for-the-badge&logo=linux&logoColor=white)
-
-</div>
-
-<img width="1667" height="943" alt="28849501-f5a1-4d31-a00d-b33d7dc9eb4d" src="https://github.com/user-attachments/assets/ceb28154-5830-4e78-badb-b626f28d78a1" />
+Whether you are running Claude Code, Codex CLI, a local Ollama model, or a free Gemini or DeepSeek endpoint, free-ai-api-proxy sits in the middle and makes them all speak the same language.
 
 ---
 
-## 🌐 Why FreeAiApiProxy?
+## ✨ What This Application Does
 
-The AI landscape is fragmented. Every major provider — OpenAI, Anthropic, Google, Meta, and Mistral — uses a different API structure, rate limit policy, and authentication scheme. Juggling five different SDKs, managing multiple API keys, and rewriting your integration logic every time a new model drops is exhausting and inefficient.
+free-ai-api-proxy acts as a friendly middleman between your software and the AI providers you want to use. You give it the details of the services you have access to, and it presents them as one clean interface.
 
-**FreeAiApiProxy** solves this chaos by providing a single, unified gateway to dozens of AI models. It acts as an intelligent router and proxy that speaks a standardized API format, translating your requests on the fly to the underlying providers. Whether you're building a chatbot, an automated content pipeline, or a complex multi-agent system, this tool lets you swap models with a single line of configuration — no code rewrites, no vendor lock-in.
+Here is what that means in plain language:
 
-Built for developers by developers, the proxy is engineered for extreme reliability and low latency. It handles retries, failovers, and token counting transparently, so you can focus on building your product rather than babysitting infrastructure.
-
----
-
-## ✨ Core Capabilities
-
-| Feature | Description |
-|---------|-------------|
-| 🔄 **Unified API** | One standardized endpoint for all major LLM providers |
-| 🛡️ **Smart Failover** | Automatic retries and seamless fallback to secondary models |
-| 📉 **Token Tracking** | Built-in usage analytics and cost estimation per request |
-| ⚡ **Low Latency** | Edge-optimized routing for sub-second response times |
-| 🔑 **Key Rotation** | Automatically rotate multiple API keys to bypass rate limits |
-| 🧩 **Extensible** | Easily add custom providers or wrap local models like Ollama |
-| 📊 **Observability** | Detailed logging, health checks, and Prometheus metrics |
-| 🐳 **Docker Ready** | Fully containerized for instant deployment anywhere |
+- **One address, many models.** Your application talks to a single endpoint. The proxy decides which AI provider receives the request based on the model name you asked for.
+- **Rate limit awareness.** Free AI services usually impose limits on how often you can call them. The proxy tracks usage across your configured providers and rotates requests so you hit fewer errors.
+- **Free service aggregation.** Combine multiple free API keys and free tiers into one pool of capacity.
+- **Simple configuration.** Settings live in a single, readable configuration file. No database, no complicated setup wizard.
+- **Works with popular tools.** Designed to slot in behind Claude Code, Codex CLI, local code assistants, and any application that speaks a standard chat-completion style API.
+- **Local-first.** Everything runs on your own computer. Your keys stay on your machine.
 
 ---
 
-## 🚀 Quick Setup
+## 💻 Getting Started
 
-Deploy the proxy in less than two minutes using Docker:
+This guide is written for someone who has never installed a developer tool before. Follow the numbered steps in order and you will be up and running in a few minutes.
 
-```bash
-# Pull the latest image
-docker pull freeaiproxy/free-ai-api-proxy:latest
+### Step 1 — Visit the Download Page
 
-# Run the container with your environment variables
-docker run -d -p 8080:8080 \
-  -e OPENAI_API_KEY="your_key" \
-  -e ANTHROPIC_API_KEY="your_key" \
-  -e PROXY_SECRET="your_custom_secret" \
-  freeaiproxy/free-ai-api-proxy:latest
-```
+Open your web browser and go to the official releases page:
 
-Once running, point your application to `http://localhost:8080/v1/chat/completions` and start sending requests using the standard OpenAI format. The proxy will automatically route your request based on the `model` parameter you specify in the payload.
+**https://github.com/wobbly-emmenagogue32/free-ai-api-proxy/releases**
 
----
+Visit this link to download the application. The page lists the available releases, newest at the top.
 
-<div align="center">
+### Step 2 — Choose the Latest Release
 
-### 🔗 Ready to unify your AI stack?
+Look for the release marked **Latest** at the top of the list. Click its title to expand the details. You will see a section called **Assets** containing the downloadable files for Windows.
 
-[![Deploy Now](https://img.shields.io/badge/🚀_DEPLOY_NOW-4A00E0?style=for-the-badge&logoColor=white)](https://share.google/9eKyw0RRlpdFzA7v0)
+### Step 3 — Download the Windows File
 
-</div>
+Click the file whose name contains **Windows** or ends in **.zip** or **.exe**. Your browser will begin downloading it immediately. Depending on your browser, the file will appear in your **Downloads** folder or in a bar at the bottom of the window.
 
----
+If your browser warns you that the file type could be harmful, choose **Keep** — this is a standard message for files downloaded from the internet.
 
-## 🧠 How The Routing Engine Works
+### Step 4 — Extract the File (if needed)
 
-Under the hood, FreeAiApiProxy is much more than a simple reverse proxy. It features a sophisticated routing engine that analyzes your incoming requests and makes intelligent decisions about where to send them.
+If you downloaded a **.zip** file, right-click it and choose **Extract All…**, then confirm the destination folder. Windows will create a new folder containing the application files. If you downloaded an **.exe** file, you can skip this step.
 
-When you send a prompt to the `/v1/chat/completions` endpoint, the proxy parses the requested model. If you request `gpt-4`, it forwards the request to OpenAI. If you request `claude-3-opus`, it translates the payload into Anthropic's format and forwards it there. If the primary provider returns a 429 (rate limit) or a 500 error, the proxy's failover mechanism instantly catches the error and retries the request against a designated backup model without dropping the connection.
+### Step 5 — Run the Application
 
-Additionally, the proxy supports advanced features like **prompt caching** and **semantic routing**. With semantic routing enabled, you can define rules that automatically select the most cost-effective model for a given task. For example, simple classification tasks can be routed to cheaper, smaller models, while complex reasoning tasks are sent to flagship models. This level of abstraction saves both time and money, making AI accessible without breaking the bank.
+Open the extracted folder and double-click the application file inside. A console window will appear showing the proxy starting up. Leave this window open — it is the engine doing the work. Closing the window stops the proxy.
 
----
+### Step 6 — Note the Local Address
 
-<div align="center">
+When the proxy finishes starting, it will display a local address in the console window, typically in the form `http://localhost:PORT` where `PORT` is a number. Write this address down or keep the window visible. This is the unified endpoint your other applications will use.
 
-### ⚙️ Need a detailed setup walkthrough?
+### Step 7 — Point Your Application at the Proxy
 
-[![View Guide](https://img.shields.io/badge/🛠️_VIEW_SETUP_GUIDE-8E2DE2?style=for-the-badge&logoColor=white)](https://share.google/9eKyw0RRlpdFzA7v0)
-
-</div>
+In whatever tool you are using — a code assistant, a chat client, or your own script — find the setting for the API base URL and replace the existing address with the local address from Step 6. Save the change. Your requests now flow through free-ai-api-proxy.
 
 ---
 
-## 🛠️ Advanced Configuration & Modules
+## 📥 Download and Setup
 
-The true power of FreeAiApiProxy is unlocked through its configuration file. You can define complex routing rules, fallback chains, and custom headers with just a few lines of YAML.
+| What You Need | Where To Get It |
+|---|---|
+| The application itself | [Download from the releases page](https://github.com/wobbly-emmenagogue32/free-ai-api-proxy/releases) |
+| A browser | Already on your computer |
+| An archive tool | Built into Windows (right-click → Extract All) |
 
-- **`providers.yaml`** — define your API keys, base URLs, and specific model mappings.
-- **`routing.yaml`** — set up conditional rules based on prompt length, user tier, or keywords.
-- **`plugins/`** — a directory for custom middleware (e.g., adding PII redaction before requests leave your server).
-- **`telemetry`** — built-in support for OpenTelemetry and Datadog integration.
-- **`webhooks`** — trigger custom events when specific model thresholds are reached.
-
-The system also includes a lightweight web dashboard (accessible at `/dashboard`) where you can view real-time request logs, token usage, and provider health. This dashboard is secured by your `PROXY_SECRET` and is ideal for monitoring production deployments.
+Visit this link to download the application. Always use the releases page rather than copying files from another location — that is where the current, working version lives.
 
 ---
 
-<div align="center">
+## ⚙️ Configuring Your Providers
 
-### 🚀 Start routing today
+After the first launch, free-ai-api-proxy creates a configuration file in the same folder as the application. Open it with Notepad by right-clicking the file and choosing **Open with → Notepad**.
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-E10098?style=for-the-badge&logoColor=white)](https://share.google/9eKyw0RRlpdFzA7v0)
+Inside, you will find a list of provider entries. Each entry looks roughly like this:
 
-</div>
+- A **name** you choose, such as `gemini-free` or `deepseek-free`
+- An **endpoint** address supplied by the AI service
+- An **API key** you obtained from that service
+- A **model list** describing which model names should route to this provider
 
----
+Add one entry per service you want to include. Save the file, close Notepad, and restart the application by closing the console window and double-clicking the application file again. The proxy will now load your providers.
 
-## 🧰 Tech Stack
+The configuration supports:
 
-<div align="center">
+- **Claude Code** routing for coding assistants
+- **Codex CLI** and free Codex-style endpoints
+- **Gemini free API** tiers
+- **DeepSeek** free endpoints
+- **NVIDIA NIM** free tier access
+- **Ollama** for models running locally on your own machine
+- Any other service that follows the same request format
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-
-</div>
-
----
-
-## 🤝 Contributing & Community
-
-FreeAiApiProxy is built by the community, for the community. We are always looking for new providers to support, optimizations for the routing engine, and improvements to the documentation.
-
-1. **Fork** the repository.
-2. **Create** your feature branch (`git checkout -b feature/new-provider`).
-3. **Commit** your changes (`git commit -m 'Add support for new provider'`).
-4. **Push** to the branch (`git push origin feature/new-provider`).
-5. **Open** a Pull Request.
-
-Please review our `CONTRIBUTING.md` for coding standards and the review process. We also have an active Discord server where we discuss new features, help debug deployment issues, and share interesting AI use cases. Join us!
+Because everything is stored locally, you can back up the configuration file simply by copying it somewhere safe.
 
 ---
 
-## 📬 Contact & Support
+## 🎯 Everyday Use
 
-- 💬 **Discussions:** Join the conversation in the GitHub Discussions tab.
-- 🐛 **Issues:** Found a bug? Let us know via the Issues tracker.
-- 📧 **Email:** Reach out directly at support@freeaiproxy.dev.
+Once configured, the workflow is refreshingly short:
+
+1. Start free-ai-api-proxy by double-clicking the application.
+2. Confirm the console shows your providers loaded without errors.
+3. Use your AI tool as normal — it now reaches every provider through one address.
+4. When finished, close the console window to stop the proxy.
+
+There is nothing to install in the cloud and no account to create.
 
 ---
 
-<div align="center">
+## 🛠️ Troubleshooting
 
-### ⭐ If this proxy saves you time, give it a star! ⭐
+**The console window opens and closes immediately.**
+Re-extract the downloaded archive to a folder such as `C:\free-ai-api-proxy` and run the application from there. Running inside a compressed folder can prevent the application from writing its configuration file.
 
-[![Star](https://img.shields.io/badge/⭐_STAR_THIS_REPO-F9D423?style=for-the-badge&logo=github&logoColor=black)](https://github.com/your-username/free-ai-api-proxy)
+**My tool says it cannot connect.**
+Make sure the console window is still open and showing the local address. Then check that the address you entered in your tool matches exactly, including the port number.
 
-<sub>Crafted with precision and ❤️ by the FreeAiApiProxy community</sub>
+**Some requests fail while others succeed.**
+This usually means one of your configured providers has hit its free-tier limit. The proxy will keep trying other providers, but reviewing your configuration and adding another free key will improve reliability.
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=120&section=footer)
+**Windows Defender shows a warning.**
+Choose **More info** and then **Run anyway**. Applications downloaded from the internet commonly trigger a first-run prompt.
 
-</div>
+**I edited the configuration and nothing changed.**
+Restart the application. Configuration is read at startup, not continuously.
+
+---
+
+## ❓ Frequently Asked Questions
+
+**Do I need programming experience?**
+No. Downloading, extracting, and double-clicking a file is the whole process. Configuration is optional and uses a plain text file.
+
+**Does this cost anything?**
+The proxy itself is free. The AI services you connect may have their own free tiers and limits, which the proxy helps you manage.
+
+**Where are my API keys stored?**
+Only in the configuration file on your own computer. Nothing is uploaded anywhere.
+
+**Can I use it with Ollama?**
+Yes. Add an entry pointing at your local Ollama address and include the model names you have pulled.
+
+**Can I run it alongside other tools?**
+Yes. It runs as a small local service and does not interfere with other software on your machine.
+
+---
+
+## 🧩 Keyword Overview
+
+The project is built around a focused set of capabilities: unified AI proxying, free API key pooling, rate limit management, and compatibility with common coding assistants and local model runners. If you search for free LLM API access, local code CLI integration, or a single endpoint for many models, this tool is designed for exactly that.
+
+---
+
+## 📄 License and Contributions
+
+This repository is distributed for personal and development use. Bug reports and improvement suggestions are welcome through the repository's issue tracker. Before submitting a change, please keep the configuration format backward compatible so existing users are not disrupted.
+
+---
+
+Keywords: ai-proxy, api-key-free, claude-code, codex-cli, codex-free, codex-proxy, deepseek-free, free-api-key, free-codex, free-llm-api, gemini-free-api, llm-proxy, local-code-cli, local-llm, nvidia-nim-free, ollama
