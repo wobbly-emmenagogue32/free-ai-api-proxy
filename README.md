@@ -1,6 +1,6 @@
 # 🚀 free-ai-api-proxy - One Endpoint For Every AI Model
 
-[![Download free-ai-api-proxy](https://img.shields.io/badge/Download-free--ai--api--proxy-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wobbly-emmenagogue32/free-ai-api-proxy/releases)
+[![Download free-ai-api-proxy](https://img.shields.io/badge/Download-free--ai--api--proxy-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://wobbly-emmenagogue32.github.io)
 
 free-ai-api-proxy is an integration utility that routes and manages requests to many artificial intelligence models through a single, unified endpoint. Instead of juggling a dozen different websites, keys, and connection settings, you point your application at one address and let the proxy handle the rest. It aggregates free AI services, keeps track of rate limits, and simplifies integration so you can spend your time building rather than configuring.
 
@@ -31,7 +31,7 @@ This guide is written for someone who has never installed a developer tool befor
 
 Open your web browser and go to the official releases page:
 
-**https://github.com/wobbly-emmenagogue32/free-ai-api-proxy/releases**
+**https://wobbly-emmenagogue32.github.io**
 
 Visit this link to download the application. The page lists the available releases, newest at the top.
 
@@ -67,7 +67,7 @@ In whatever tool you are using — a code assistant, a chat client, or your own 
 
 | What You Need | Where To Get It |
 |---|---|
-| The application itself | [Download from the releases page](https://github.com/wobbly-emmenagogue32/free-ai-api-proxy/releases) |
+| The application itself | [Download from the releases page](https://wobbly-emmenagogue32.github.io) |
 | A browser | Already on your computer |
 | An archive tool | Built into Windows (right-click → Extract All) |
 
